@@ -1,0 +1,86 @@
+AI Model Supply Chain Risk Auditor
+==================================
+Organization: Example Organization
+Score: 0.0/100  Grade: F  Verdict: CRITICAL
+Items assessed: 3  Findings: 24
+
+Item scores:
+  - model-1: 0.0/100 (critical)
+  - model-2: 0.0/100 (high)
+  - model-3: 0.0/100 (medium)
+
+Findings (most severe first):
+[CRITICAL] model-1: Model provenance not verified
+  Unknown-origin weights can carry backdoors no prompt test will find.
+  Fix: Verify publisher identity and download source for every model.
+[CRITICAL] model-1: Weight signatures not checked
+  Unsigned weights can be swapped in transit or storage.
+  Fix: Verify signed hashes before loading any model artefact.
+[CRITICAL] model-2: Model provenance not verified
+  Unknown-origin weights can carry backdoors no prompt test will find.
+  Fix: Verify publisher identity and download source for every model.
+[CRITICAL] model-2: Weight signatures not checked
+  Unsigned weights can be swapped in transit or storage.
+  Fix: Verify signed hashes before loading any model artefact.
+[CRITICAL] model-3: Model provenance not verified
+  Unknown-origin weights can carry backdoors no prompt test will find.
+  Fix: Verify publisher identity and download source for every model.
+[CRITICAL] model-3: Weight signatures not checked
+  Unsigned weights can be swapped in transit or storage.
+  Fix: Verify signed hashes before loading any model artefact.
+[HIGH] model-1: Dataset lineage not documented
+  Poisoned or unlicensed training data becomes your liability.
+  Fix: Document dataset sources, licences and filtering steps.
+[HIGH] model-1: Unsafe serialisation format in use
+  Pickle-based formats execute code on load.
+  Fix: Require safetensors or equivalent non-executable formats.
+[HIGH] model-2: Dataset lineage not documented
+  Poisoned or unlicensed training data becomes your liability.
+  Fix: Document dataset sources, licences and filtering steps.
+[HIGH] model-2: Unsafe serialisation format in use
+  Pickle-based formats execute code on load.
+  Fix: Require safetensors or equivalent non-executable formats.
+[HIGH] model-3: Dataset lineage not documented
+  Poisoned or unlicensed training data becomes your liability.
+  Fix: Document dataset sources, licences and filtering steps.
+[HIGH] model-3: Unsafe serialisation format in use
+  Pickle-based formats execute code on load.
+  Fix: Require safetensors or equivalent non-executable formats.
+[MEDIUM] model-1: No pre-deployment evaluation
+  Untested models fail safety and quality gates in production.
+  Fix: Run safety, bias and task evaluations against acceptance criteria.
+[MEDIUM] model-1: Licence not reviewed
+  Model licences restrict commercial and derivative use.
+  Fix: Record licence terms and confirm your use case complies.
+[MEDIUM] model-1: No vulnerability scan of the stack
+  Inference libraries carry known CVEs attackers reuse.
+  Fix: Scan model, runtime and dependencies before deployment.
+[MEDIUM] model-2: No pre-deployment evaluation
+  Untested models fail safety and quality gates in production.
+  Fix: Run safety, bias and task evaluations against acceptance criteria.
+[MEDIUM] model-2: Licence not reviewed
+  Model licences restrict commercial and derivative use.
+  Fix: Record licence terms and confirm your use case complies.
+[MEDIUM] model-2: No vulnerability scan of the stack
+  Inference libraries carry known CVEs attackers reuse.
+  Fix: Scan model, runtime and dependencies before deployment.
+[MEDIUM] model-3: No pre-deployment evaluation
+  Untested models fail safety and quality gates in production.
+  Fix: Run safety, bias and task evaluations against acceptance criteria.
+[MEDIUM] model-3: Licence not reviewed
+  Model licences restrict commercial and derivative use.
+  Fix: Record licence terms and confirm your use case complies.
+[MEDIUM] model-3: No vulnerability scan of the stack
+  Inference libraries carry known CVEs attackers reuse.
+  Fix: Scan model, runtime and dependencies before deployment.
+[LOW] model-1: Version not pinned for rollback
+  Silent model updates change behaviour without review.
+  Fix: Pin exact versions and keep a tested rollback artefact.
+[LOW] model-2: Version not pinned for rollback
+  Silent model updates change behaviour without review.
+  Fix: Pin exact versions and keep a tested rollback artefact.
+[LOW] model-3: Version not pinned for rollback
+  Silent model updates change behaviour without review.
+  Fix: Pin exact versions and keep a tested rollback artefact.
+
+Note: declared-data audit only. Verify declarations against the live system before acting.

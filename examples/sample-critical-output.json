@@ -1,0 +1,221 @@
+{
+  "tool": "ai-model-supply-chain-risk-auditor",
+  "version": "1.0.0",
+  "title": "AI Model Supply Chain Risk Auditor",
+  "organization": "Example Organization",
+  "score": 0.0,
+  "grade": "F",
+  "verdict": "CRITICAL",
+  "item_count": 3,
+  "details": [
+    {
+      "id": "model-1",
+      "score": 0.0,
+      "label": "critical"
+    },
+    {
+      "id": "model-2",
+      "score": 0.0,
+      "label": "high"
+    },
+    {
+      "id": "model-3",
+      "score": 0.0,
+      "label": "medium"
+    }
+  ],
+  "findings": [
+    {
+      "severity": "critical",
+      "subject": "model-1",
+      "id": "provenance_verified",
+      "title": "Model provenance not verified",
+      "detail": "Unknown-origin weights can carry backdoors no prompt test will find.",
+      "fix": "Verify publisher identity and download source for every model."
+    },
+    {
+      "severity": "critical",
+      "subject": "model-1",
+      "id": "weights_signature_checked",
+      "title": "Weight signatures not checked",
+      "detail": "Unsigned weights can be swapped in transit or storage.",
+      "fix": "Verify signed hashes before loading any model artefact."
+    },
+    {
+      "severity": "critical",
+      "subject": "model-2",
+      "id": "provenance_verified",
+      "title": "Model provenance not verified",
+      "detail": "Unknown-origin weights can carry backdoors no prompt test will find.",
+      "fix": "Verify publisher identity and download source for every model."
+    },
+    {
+      "severity": "critical",
+      "subject": "model-2",
+      "id": "weights_signature_checked",
+      "title": "Weight signatures not checked",
+      "detail": "Unsigned weights can be swapped in transit or storage.",
+      "fix": "Verify signed hashes before loading any model artefact."
+    },
+    {
+      "severity": "critical",
+      "subject": "model-3",
+      "id": "provenance_verified",
+      "title": "Model provenance not verified",
+      "detail": "Unknown-origin weights can carry backdoors no prompt test will find.",
+      "fix": "Verify publisher identity and download source for every model."
+    },
+    {
+      "severity": "critical",
+      "subject": "model-3",
+      "id": "weights_signature_checked",
+      "title": "Weight signatures not checked",
+      "detail": "Unsigned weights can be swapped in transit or storage.",
+      "fix": "Verify signed hashes before loading any model artefact."
+    },
+    {
+      "severity": "high",
+      "subject": "model-1",
+      "id": "dataset_lineage_documented",
+      "title": "Dataset lineage not documented",
+      "detail": "Poisoned or unlicensed training data becomes your liability.",
+      "fix": "Document dataset sources, licences and filtering steps."
+    },
+    {
+      "severity": "high",
+      "subject": "model-1",
+      "id": "safe_serialisation_format",
+      "title": "Unsafe serialisation format in use",
+      "detail": "Pickle-based formats execute code on load.",
+      "fix": "Require safetensors or equivalent non-executable formats."
+    },
+    {
+      "severity": "high",
+      "subject": "model-2",
+      "id": "dataset_lineage_documented",
+      "title": "Dataset lineage not documented",
+      "detail": "Poisoned or unlicensed training data becomes your liability.",
+      "fix": "Document dataset sources, licences and filtering steps."
+    },
+    {
+      "severity": "high",
+      "subject": "model-2",
+      "id": "safe_serialisation_format",
+      "title": "Unsafe serialisation format in use",
+      "detail": "Pickle-based formats execute code on load.",
+      "fix": "Require safetensors or equivalent non-executable formats."
+    },
+    {
+      "severity": "high",
+      "subject": "model-3",
+      "id": "dataset_lineage_documented",
+      "title": "Dataset lineage not documented",
+      "detail": "Poisoned or unlicensed training data becomes your liability.",
+      "fix": "Document dataset sources, licences and filtering steps."
+    },
+    {
+      "severity": "high",
+      "subject": "model-3",
+      "id": "safe_serialisation_format",
+      "title": "Unsafe serialisation format in use",
+      "detail": "Pickle-based formats execute code on load.",
+      "fix": "Require safetensors or equivalent non-executable formats."
+    },
+    {
+      "severity": "medium",
+      "subject": "model-1",
+      "id": "evaluation_before_deploy",
+      "title": "No pre-deployment evaluation",
+      "detail": "Untested models fail safety and quality gates in production.",
+      "fix": "Run safety, bias and task evaluations against acceptance criteria."
+    },
+    {
+      "severity": "medium",
+      "subject": "model-1",
+      "id": "licence_reviewed",
+      "title": "Licence not reviewed",
+      "detail": "Model licences restrict commercial and derivative use.",
+      "fix": "Record licence terms and confirm your use case complies."
+    },
+    {
+      "severity": "medium",
+      "subject": "model-1",
+      "id": "vulnerability_scan_done",
+      "title": "No vulnerability scan of the stack",
+      "detail": "Inference libraries carry known CVEs attackers reuse.",
+      "fix": "Scan model, runtime and dependencies before deployment."
+    },
+    {
+      "severity": "medium",
+      "subject": "model-2",
+      "id": "evaluation_before_deploy",
+      "title": "No pre-deployment evaluation",
+      "detail": "Untested models fail safety and quality gates in production.",
+      "fix": "Run safety, bias and task evaluations against acceptance criteria."
+    },
+    {
+      "severity": "medium",
+      "subject": "model-2",
+      "id": "licence_reviewed",
+      "title": "Licence not reviewed",
+      "detail": "Model licences restrict commercial and derivative use.",
+      "fix": "Record licence terms and confirm your use case complies."
+    },
+    {
+      "severity": "medium",
+      "subject": "model-2",
+      "id": "vulnerability_scan_done",
+      "title": "No vulnerability scan of the stack",
+      "detail": "Inference libraries carry known CVEs attackers reuse.",
+      "fix": "Scan model, runtime and dependencies before deployment."
+    },
+    {
+      "severity": "medium",
+      "subject": "model-3",
+      "id": "evaluation_before_deploy",
+      "title": "No pre-deployment evaluation",
+      "detail": "Untested models fail safety and quality gates in production.",
+      "fix": "Run safety, bias and task evaluations against acceptance criteria."
+    },
+    {
+      "severity": "medium",
+      "subject": "model-3",
+      "id": "licence_reviewed",
+      "title": "Licence not reviewed",
+      "detail": "Model licences restrict commercial and derivative use.",
+      "fix": "Record licence terms and confirm your use case complies."
+    },
+    {
+      "severity": "medium",
+      "subject": "model-3",
+      "id": "vulnerability_scan_done",
+      "title": "No vulnerability scan of the stack",
+      "detail": "Inference libraries carry known CVEs attackers reuse.",
+      "fix": "Scan model, runtime and dependencies before deployment."
+    },
+    {
+      "severity": "low",
+      "subject": "model-1",
+      "id": "rollback_version_pinned",
+      "title": "Version not pinned for rollback",
+      "detail": "Silent model updates change behaviour without review.",
+      "fix": "Pin exact versions and keep a tested rollback artefact."
+    },
+    {
+      "severity": "low",
+      "subject": "model-2",
+      "id": "rollback_version_pinned",
+      "title": "Version not pinned for rollback",
+      "detail": "Silent model updates change behaviour without review.",
+      "fix": "Pin exact versions and keep a tested rollback artefact."
+    },
+    {
+      "severity": "low",
+      "subject": "model-3",
+      "id": "rollback_version_pinned",
+      "title": "Version not pinned for rollback",
+      "detail": "Silent model updates change behaviour without review.",
+      "fix": "Pin exact versions and keep a tested rollback artefact."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+severity,subject,finding_id,title,detail,fix,score,grade,verdict
+critical,model-1,provenance_verified,Model provenance not verified,Unknown-origin weights can carry backdoors no prompt test will find.,Verify publisher identity and download source for every model.,46.9,D,UNGUARDED
+critical,model-2,weights_signature_checked,Weight signatures not checked,Unsigned weights can be swapped in transit or storage.,Verify signed hashes before loading any model artefact.,46.9,D,UNGUARDED
+critical,model-3,provenance_verified,Model provenance not verified,Unknown-origin weights can carry backdoors no prompt test will find.,Verify publisher identity and download source for every model.,46.9,D,UNGUARDED
+high,model-1,safe_serialisation_format,Unsafe serialisation format in use,Pickle-based formats execute code on load.,Require safetensors or equivalent non-executable formats.,46.9,D,UNGUARDED
+high,model-2,dataset_lineage_documented,Dataset lineage not documented,Poisoned or unlicensed training data becomes your liability.,"Document dataset sources, licences and filtering steps.",46.9,D,UNGUARDED
+high,model-3,safe_serialisation_format,Unsafe serialisation format in use,Pickle-based formats execute code on load.,Require safetensors or equivalent non-executable formats.,46.9,D,UNGUARDED
+medium,model-1,evaluation_before_deploy,No pre-deployment evaluation,Untested models fail safety and quality gates in production.,"Run safety, bias and task evaluations against acceptance criteria.",46.9,D,UNGUARDED
+medium,model-1,vulnerability_scan_done,No vulnerability scan of the stack,Inference libraries carry known CVEs attackers reuse.,"Scan model, runtime and dependencies before deployment.",46.9,D,UNGUARDED
+medium,model-2,licence_reviewed,Licence not reviewed,Model licences restrict commercial and derivative use.,Record licence terms and confirm your use case complies.,46.9,D,UNGUARDED
+medium,model-3,evaluation_before_deploy,No pre-deployment evaluation,Untested models fail safety and quality gates in production.,"Run safety, bias and task evaluations against acceptance criteria.",46.9,D,UNGUARDED
+medium,model-3,vulnerability_scan_done,No vulnerability scan of the stack,Inference libraries carry known CVEs attackers reuse.,"Scan model, runtime and dependencies before deployment.",46.9,D,UNGUARDED
+low,model-2,rollback_version_pinned,Version not pinned for rollback,Silent model updates change behaviour without review.,Pin exact versions and keep a tested rollback artefact.,46.9,D,UNGUARDED

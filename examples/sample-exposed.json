@@ -1,0 +1,41 @@
+{
+  "organization": "Example Organization",
+  "models": [
+    {
+      "id": "model-1",
+      "criticality": "critical",
+      "provenance_verified": false,
+      "weights_signature_checked": true,
+      "safe_serialisation_format": false,
+      "dataset_lineage_documented": true,
+      "vulnerability_scan_done": false,
+      "licence_reviewed": true,
+      "evaluation_before_deploy": false,
+      "rollback_version_pinned": true
+    },
+    {
+      "id": "model-2",
+      "criticality": "high",
+      "provenance_verified": true,
+      "weights_signature_checked": false,
+      "safe_serialisation_format": true,
+      "dataset_lineage_documented": false,
+      "vulnerability_scan_done": true,
+      "licence_reviewed": false,
+      "evaluation_before_deploy": true,
+      "rollback_version_pinned": false
+    },
+    {
+      "id": "model-3",
+      "criticality": "medium",
+      "provenance_verified": false,
+      "weights_signature_checked": true,
+      "safe_serialisation_format": false,
+      "dataset_lineage_documented": true,
+      "vulnerability_scan_done": false,
+      "licence_reviewed": true,
+      "evaluation_before_deploy": false,
+      "rollback_version_pinned": true
+    }
+  ]
+}
